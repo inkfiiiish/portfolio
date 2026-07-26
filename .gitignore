@@ -1,0 +1,15 @@
+# 忽略视频文件（已存储在百度网盘）
+videos/
+*.mp4
+*.mov
+*.avi
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
