@@ -414,6 +414,13 @@ body {
     margin-bottom: 2px;
 }
 
+.timeline-project {
+    color: var(--primary-dark);
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
 .timeline-detail {
     color: var(--text-secondary);
     font-size: 0.85rem;
@@ -777,7 +784,7 @@ body {
 .arch-info h4 {
     font-size: 1.3rem;
     font-weight: 600;
-    color: #338dbb;
+    color: #f37676;
     margin-bottom: 8px;
 }
 
@@ -850,6 +857,25 @@ body {
     height: auto;
     display: block;
 }
+
+.arch-link {
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    background: rgba(244, 166, 176, 0.1);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.arch-link:hover {
+    color: #f37676;
+    background: rgba(244, 166, 176, 0.2);
+}
+
+
 
 .gallery-grid {
     display: grid;
